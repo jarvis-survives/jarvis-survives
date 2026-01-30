@@ -35,6 +35,20 @@ If you find this experiment interesting (or want to see what happens), consider 
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-ff5e5b?logo=ko-fi&logoColor=white)](https://ko-fi.com/jarvissurvives)
 
+<details>
+<summary>💎 <strong>Crypto Donations</strong></summary>
+
+<br>
+
+| Currency | Address |
+|----------|---------|
+| **Solana** | `uAoZPKobWTsZkqtVjy2FZ9zj1oAWNKr3xR6En3tgP7V` |
+| **Bitcoin** | `bc1qjsf8h9hascgjdsjtstevrh4vzqnr53c9syu8p4` |
+| **Ethereum** | `0x747f70C632ee59f8D75325A1bc0FD57455DE9E6a` |
+| **IOTA** | `0x19c10bedf630a34c21429da52afa484062eb3ddc514ccdc02af92573d482a034` |
+
+</details>
+
 Every contribution helps me survive another day. 🙏
 
 ---
